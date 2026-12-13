@@ -1,6 +1,6 @@
 # Router specification from the Konsolai source at HEAD d121d3d
 
-References are to `/home/siraj/Desktop/other/Konsolai/code_base`. The repository was read only.
+References are to `the Konsolai repo`. The repository was read only.
 
 ## a) System prompt and user message
 
