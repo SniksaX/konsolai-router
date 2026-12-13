@@ -1,0 +1,13 @@
+*
+!*/
+!/.gitignore
+!/README.md
+!/examples/lab/*.py
+!/examples/lab/*.md
+!/examples/lab/requirements*.txt
+!/results/run1/summary.md
+/examples/lab/__pycache__/
+/examples/lab/agreement.md
+/results/run1/summary.md
+/examples/lab/README.md
+/examples/lab/kaggle_run.md

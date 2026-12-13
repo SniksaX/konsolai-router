@@ -1,0 +1,14 @@
+# Versions reported on the Kaggle T4 run. requirements.txt is not edited.
+torch==2.7.1
+transformers==5.28.0.dev0
+peft==0.22.0
+trl==1.20.0
+accelerate==1.16.0
+bitsandbytes==0.51.0
+datasets==5.2.0
+huggingface-hub==2.7.0
+pyarrow==26.0.1
+mistral-common>=1.8.6
+# torchvision and torchaudio were uninstalled.
+# transformers was installed from git main; the commit was not recorded.
+# torch was the cu126 build.
