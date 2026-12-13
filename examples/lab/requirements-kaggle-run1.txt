@@ -1,4 +1,3 @@
-# Versions reported on the Kaggle T4 run. requirements.txt is not edited.
 torch==2.7.1
 transformers==5.28.0.dev0
 peft==0.22.0
